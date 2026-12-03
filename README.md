@@ -2,15 +2,13 @@
 
 **AI Architect / IT Systems Engineer & Administrator** · Austin, TX · Healthcare Enterprise IT
 
-I automate IT operations in healthcare: AI triage agents, n8n workflows, and Intune and Entra ID administration.
-
 ## What I do
 
-Three kinds of work that build on each other:
+I automate IT operations in healthcare, across three connected kinds of work:
 
-1. **Set up people and devices:** who someone is, what they can access, and a laptop or phone that is ready and secure.
+1. **Add AI where judgment is needed:** agents that read incoming tickets, sort and route them, and write the first triage notes.
 2. **Connect the systems:** workflows that pass information between HR, help desk, device, and shipping tools, so nobody retypes it.
-3. **Add AI where judgment is needed:** agents that read incoming tickets, sort and route them, and write the first triage notes.
+3. **Set up people and devices:** who someone is, what they can access, and a laptop or phone that is ready and secure.
 
 ## What's here
 
